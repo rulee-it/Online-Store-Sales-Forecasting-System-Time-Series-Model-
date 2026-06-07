@@ -1,1 +1,7 @@
-
+streamlit
+pandas
+numpy
+prophet
+statsmodels
+scikit-learn
+matplotlib
