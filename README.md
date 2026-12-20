@@ -1,4 +1,4 @@
-# Online-Store-Sales-Forecasting-System-Time-Series-Model-
+# SalesPulse - Online-Store-Sales-Forecasting-System-Time-Series-Model-
 
 An Online Sales Forecasting System that predicts future sales trends using **ARIMA** and **Prophet** time-series forecasting models. The project provides an interactive web interface for visualizing historical sales data and future predictions, helping businesses make data-driven decisions.
 
